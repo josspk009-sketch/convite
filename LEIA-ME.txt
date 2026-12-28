@@ -1,0 +1,25 @@
+ENTRE NÓS — projeto inicial
+
+O que já funciona:
+- Layout responsivo para celular e computador.
+- Navegação entre as seções.
+- Perguntas editáveis.
+- Salvar respostas no armazenamento local do navegador.
+- Exportar respostas em arquivo TXT.
+- Adicionar sugestões e links à caixa de ideias (localmente).
+
+IMPORTANTE:
+Esta é a primeira versão visual e funcional local. Ela AINDA NÃO é um site privado online:
+- Respostas e sugestões ficam somente no navegador/aparelho em que foram inseridas.
+- Ela não consegue enviar sugestões para você pela internet nesta etapa.
+- Não coloque informações muito pessoais ou sensíveis aqui.
+
+Para colocar online com respostas compartilhadas e acesso privado, será necessário configurar um backend (por exemplo, Supabase ou Firebase), criar autenticação e regras de acesso, e depois publicar o site. Não compartilhe senhas ou chaves privadas em conversas públicas.
+
+Como testar no Termux:
+1. Extraia o ZIP.
+2. Entre na pasta do projeto.
+3. Execute: python -m http.server 8080
+4. Abra no navegador: http://127.0.0.1:8080
+
+Também é possível abrir index.html diretamente em alguns navegadores.
